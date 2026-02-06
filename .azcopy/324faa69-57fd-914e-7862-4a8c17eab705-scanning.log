@@ -1,0 +1,75 @@
+2026/02/06 09:38:11 AzcopyVersion  10.30.0~preview.1
+2026/02/06 09:38:11 OS-Environment  linux
+2026/02/06 09:38:11 OS-Architecture  amd64
+2026/02/06 09:38:11 Log times are in UTC. Local time is 6 Feb 2026 09:38:11
+2026/02/06 09:38:11 ==> REQUEST/RESPONSE (Try=1/16.853842ms, OpTime=41.42648ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/59c2351a-cd10-448f-bde2-72192b651d55/client?se=2026-02-06T09%3A48%3A08Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-06T09%3A37%3A08Z&sv=2025-05-05
+   X-Ms-Request-Id: [f50f0fd4-901e-0069-4f4c-97a333000000]
+
+2026/02/06 09:38:11 ==> REQUEST/RESPONSE (Try=1/3.434981ms, OpTime=3.472761ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   GET https://devlmsstorage.blob.core.windows.net/59c2351a-cd10-448f-bde2-72192b651d55?comp=list&maxresults=1&prefix=client%2F&restype=container&se=2026-02-06T09%3A48%3A08Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-06T09%3A37%3A08Z&sv=2025-05-05
+   X-Ms-Request-Id: [f50f0fe1-901e-0069-5a4c-97a333000000]
+
+2026/02/06 09:38:11 ==> REQUEST/RESPONSE (Try=1/13.858076ms, OpTime=13.968403ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   HEAD https://devlmsstorage.blob.core.windows.net/59c2351a-cd10-448f-bde2-72192b651d55/client?se=2026-02-06T09%3A48%3A08Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-06T09%3A37%3A08Z&sv=2025-05-05
+   X-Ms-Request-Id: [f50f100e-901e-0069-044c-97a333000000]
+
+2026/02/06 09:38:11 ==> REQUEST/RESPONSE (Try=1/4.922994ms, OpTime=4.946037ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   GET https://devlmsstorage.blob.core.windows.net/59c2351a-cd10-448f-bde2-72192b651d55?comp=list&delimiter=%2F&include=metadata&prefix=client%2F&restype=container&se=2026-02-06T09%3A48%3A08Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-06T09%3A37%3A08Z&sv=2025-05-05
+   X-Ms-Request-Id: [f50f101b-901e-0069-104c-97a333000000]
+
+2026/02/06 09:38:11 File .env was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 File .gitignore was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 File index.html was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 File package-lock.json was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 File package.json was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 File vite.config.js was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 ==> REQUEST/RESPONSE (Try=1/3.660931ms, OpTime=3.680368ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   GET https://devlmsstorage.blob.core.windows.net/59c2351a-cd10-448f-bde2-72192b651d55?comp=list&delimiter=%2F&include=metadata&prefix=client%2Fsrc%2F&restype=container&se=2026-02-06T09%3A48%3A08Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-06T09%3A37%3A08Z&sv=2025-05-05
+   X-Ms-Request-Id: [f50f1021-901e-0069-164c-97a333000000]
+
+2026/02/06 09:38:11 File src/App.jsx was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 File src/main.jsx was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 ==> REQUEST/RESPONSE (Try=1/10.331263ms, OpTime=10.354477ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   GET https://devlmsstorage.blob.core.windows.net/59c2351a-cd10-448f-bde2-72192b651d55?comp=list&delimiter=%2F&include=metadata&prefix=client%2Fsrc%2Fapi%2F&restype=container&se=2026-02-06T09%3A48%3A08Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-06T09%3A37%3A08Z&sv=2025-05-05
+   X-Ms-Request-Id: [f50f102a-901e-0069-1f4c-97a333000000]
+
+2026/02/06 09:38:11 File src/api/activities.api.js was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 File src/api/config.js was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 File src/api/dashboard.api.js was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 File src/api/logs.api.js was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 File src/api/reports.api.js was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 File src/api/users.api.js was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 ==> REQUEST/RESPONSE (Try=1/8.043173ms, OpTime=18.708482ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   GET https://devlmsstorage.blob.core.windows.net/59c2351a-cd10-448f-bde2-72192b651d55?comp=list&delimiter=%2F&include=metadata&prefix=client%2Fsrc%2Fcomponents%2F&restype=container&se=2026-02-06T09%3A48%3A08Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-06T09%3A37%3A08Z&sv=2025-05-05
+   X-Ms-Request-Id: [f50f1035-901e-0069-294c-97a333000000]
+
+2026/02/06 09:38:11 File src/components/ActivityRow.jsx was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 File src/components/Pagination.jsx was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 File src/components/StatCard.jsx was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 File src/components/UserRow.jsx was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 ==> REQUEST/RESPONSE (Try=1/8.587241ms, OpTime=22.373822ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   GET https://devlmsstorage.blob.core.windows.net/59c2351a-cd10-448f-bde2-72192b651d55?comp=list&delimiter=%2F&include=metadata&prefix=client%2Fsrc%2Fpages%2F&restype=container&se=2026-02-06T09%3A48%3A08Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-06T09%3A37%3A08Z&sv=2025-05-05
+   X-Ms-Request-Id: [4a6e305b-701e-002c-4a4c-9776d0000000]
+
+2026/02/06 09:38:11 File src/pages/Activities.jsx was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 File src/pages/Dashboard.jsx was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 File src/pages/Logs.jsx was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 File src/pages/Reports.jsx was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 File src/pages/Users.jsx was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 ==> REQUEST/RESPONSE (Try=1/8.443723ms, OpTime=24.796156ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   GET https://devlmsstorage.blob.core.windows.net/59c2351a-cd10-448f-bde2-72192b651d55?comp=list&delimiter=%2F&include=metadata&prefix=client%2Fsrc%2Fstyles%2F&restype=container&se=2026-02-06T09%3A48%3A08Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-06T09%3A37%3A08Z&sv=2025-05-05
+   X-Ms-Request-Id: [fe11cca5-a01e-0072-234c-979d30000000]
+
+2026/02/06 09:38:11 File src/styles/common.css was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 ==> REQUEST/RESPONSE (Try=1/8.683822ms, OpTime=25.021296ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   GET https://devlmsstorage.blob.core.windows.net/59c2351a-cd10-448f-bde2-72192b651d55?comp=list&delimiter=%2F&include=metadata&prefix=client%2Fsrc%2Futils%2F&restype=container&se=2026-02-06T09%3A48%3A08Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-06T09%3A37%3A08Z&sv=2025-05-05
+   X-Ms-Request-Id: [03595fe7-301e-002d-274c-97290c000000]
+
+2026/02/06 09:38:11 File src/utils/formatters.js was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:11 ==> REQUEST/RESPONSE (Try=1/9.571924ms, OpTime=26.015237ms) -- RESPONSE SUCCESSFULLY RECEIVED
+   GET https://devlmsstorage.blob.core.windows.net/59c2351a-cd10-448f-bde2-72192b651d55?comp=list&delimiter=%2F&include=metadata&prefix=client%2Fsrc%2Fhooks%2F&restype=container&se=2026-02-06T09%3A48%3A08Z&sig=-REDACTED-&sp=rwdftlacupi&spr=https&srt=sco&ss=btqf&st=2026-02-06T09%3A37%3A08Z&sv=2025-05-05
+   X-Ms-Request-Id: [9b350890-301e-005f-694c-972e43000000]
+
+2026/02/06 09:38:11 File src/hooks/usePolling.js was skipped because the source has an older LMT than the destination
+2026/02/06 09:38:13 Closing Log
